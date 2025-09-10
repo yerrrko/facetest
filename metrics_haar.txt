@@ -1,0 +1,6 @@
+{
+  "total_images": 500,
+  "total_faces": 1436,
+  "avg_faces": 2.872,
+  "time_sec": 49.43233060836792
+}
